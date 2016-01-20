@@ -23,9 +23,9 @@ windows console program
 windows 10
 
 ---------------------
-@var s = File.ReadAllText(infile,Encoding.Default);
+var s = File.ReadAllText(infile,Encoding.Default);
 using (var sw = new StreamWriter(outfile, false, Encoding.UTF8))
 {
        sw.WriteLine(s);
        sw.Close();
-}@
+}
